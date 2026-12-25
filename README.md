@@ -13,7 +13,7 @@ This repository contains demo code for the following paper:
 }
 `
 
-!(https://github.com/OmidiAmin/LITE/blob/main/Picture1.png)
+![Architecture](https://github.com/OmidiAmin/LITE/blob/main/Picture1.png)
 
 
 <p align="center">
