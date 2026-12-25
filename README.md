@@ -14,8 +14,3 @@ This repository contains demo code for the following paper:
 `
 
 ![Picture1](https://github.com/OmidiAmin/LITE/blob/main/Picture1.png)
-
-
-<p align="center">
-  <img src="Picture1.png" width="600" alt="Picture1">
-</p>
