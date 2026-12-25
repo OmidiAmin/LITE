@@ -13,6 +13,9 @@ This repository contains demo code for the following paper:
 }
 `
 
+![Architecture](https://raw.githubusercontent.com/OmidiAmin//LITE/main/images/Picture1.png)
+
+
 <p align="center">
   <img src="Picture1.png" width="600" alt="Architecture">
 </p>
