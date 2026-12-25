@@ -13,7 +13,7 @@ This repository contains demo code for the following paper:
 }
 `
 
-*Abstract—*
+**Abstract**
 
 The substantial computational complexity of Deep
 Neural Networks (DNN) remains a fundamental challenge. A
