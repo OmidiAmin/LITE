@@ -1,6 +1,7 @@
 # LITE: Layerwise wInning Ticket Estimator
 
 This repository contains a demo code for the following paper:
+
 `
 @article{omidi2026securing,
   author       = {Omidi, Mohammad Amin and Seyfe, Babak and Valaee, Shahrokh},
