@@ -14,5 +14,5 @@ This repository contains demo code for the following paper:
 `
 
 <p align="center">
-  <img src="./Picture1.png" width="600" alt="Architecture">
+  <img src="LITE/Picture1.png" width="600" alt="Architecture">
 </p>
