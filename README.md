@@ -12,3 +12,4 @@ This repository contains a demo code for the following paper:
   primaryClass = {cs.ML}
 }
 `
+![Image description](images/architecture.png)
