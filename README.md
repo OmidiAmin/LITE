@@ -43,5 +43,14 @@ randomly chosen parameters.
 
 
 ![Picture1](https://github.com/OmidiAmin/LITE/blob/main/img/Picture1.png)
-![Picture1](https://github.com/OmidiAmin/LITE/blob/main/Picture2.png)
+![Picture1](https://github.com/OmidiAmin/LITE/blob/main/img/Picture2.png)
 Fig.1. Intuition for learning without updating the network weights in the hidden layers. (a) In each layer of the FCN architecture, we assume that the layer weights are fixed after their initial random selection. Instead, the output node features are compressed by learning a compression function using a simple linear model. The compression function is then used to prune the node features. The retained node features and their transformed versions by the l-th layer are concatenated and used as the input for the next round of pruning. (b) For CNNs, before applying pruning, we apply global average pooling to convert the feature map of each node into a scalar.
+
+
+![Picture1](https://github.com/OmidiAmin/LITE/blob/main/img/Picture3.png)
+![Picture1](https://github.com/OmidiAmin/LITE/blob/main/img/Picture4.png)
+![Picture1](https://github.com/OmidiAmin/LITE/blob/main/img/Picture5.png)
+Fig. 4. Comparison of the performance of LITE-CNN with conventional
+training of the unpruned CNN (with L = 10 layers and d = 300 nodes) on
+the Fashion-MNIST dataset based on (a) test accuracy (%), (b) training time
+(s), and (c) test time (s).
