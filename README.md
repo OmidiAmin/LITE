@@ -12,4 +12,4 @@ This repository contains demo code for the following paper:
   primaryClass = {cs.ML}
 }
 `
-![Image description](images/Picture1.png)
+![Image description](Picture1.png)
