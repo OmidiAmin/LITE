@@ -13,11 +13,6 @@ This repository contains demo code for the following paper:
 }
 `
 
-![Intuition for learning without updating the network weights in the
-hidden layers. (a) In each layer of the FCN architecture, we assume that the
-layer weights are fixed after their initial random selection. Instead, the output
-node features are compressed by learning a compression function using a
-simple linear model. The compression function is then used to prune the
-node features. The retained node features and their transformed versions by
-the l-th layer are concatenated and used as the input for the next round of
-pruning.](Picture1.png)
+<p align="center">
+  <img src="Picture1.png" width="600" alt="Architecture">
+</p>
