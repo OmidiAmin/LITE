@@ -1,6 +1,6 @@
 # LITE: Layerwise wInning Ticket Estimator
 
-This repository contains a demo code for the following paper:
+This repository contains demo code for the following paper:
 
 `
 @article{omidi2026securing,
@@ -12,4 +12,4 @@ This repository contains a demo code for the following paper:
   primaryClass = {cs.ML}
 }
 `
-![Image description](images/architecture.png)
+![Image description](images/Picture1.png)
